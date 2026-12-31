@@ -1,357 +1,361 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Michael R. Hall — Gameplay Engineer</title>
-  <meta property="og:title" content="Michael Hall — Gameplay Engineer" />
-  <meta property="og:description" content="UE5 gameplay & AI systems engineer. C++, multiplayer, Behavior Trees." />
-  <meta property="og:url" content="https://michael-hall.dev" />
-  <meta property="og:type" content="website" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-
-  <div class="page-wrapper">
-
-    <!-- ===================== NAV ===================== -->
-    <!-- #1: name larger, "gameplay engineer" inline beside name -->
-    <!-- #2: nav tabs replaced with social link buttons -->
-    <nav class="nav">
-      <div class="nav-logo-inline">
-        <span class="nav-logo-name-lg">Michael R. Hall</span>
-        <span class="nav-logo-divider">//</span>
-        <span class="nav-logo-id-inline">Gameplay Engineer</span>
-      </div>
-      <div class="footer-links">
-        <a class="footer-link" href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank">LinkedIn</a>
-        <a class="footer-link" href="https://github.com/michaelrhall12345" target="_blank">GitHub</a>
-        <a class="footer-link" href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank">Fiverr</a>
-        <a class="footer-link" href="assets/resume.pdf" target="_blank">Resume</a>
-      </div>
-    </nav>
-
-    <!-- ===================== HERO ===================== -->
-    <section class="hero-layout" style="display:grid; grid-template-columns:1fr 230px; gap:2rem; align-items:start; margin-bottom:2.5rem;">
-
-      <div>
-        <!-- #3: personal intro, not a slogan -->
-        <h1 style="font-family:var(--font-mono); font-size:44px; font-weight:400; color:var(--black); line-height:1.0; letter-spacing:-0.02em; margin-bottom:18px;">
-          Hey, I'm <span class="orange">Michael.</span>
-        </h1>
-        <p style="font-family:var(--font-mono); font-size:15px; color:var(--grey-text); line-height:1.9; max-width:460px; margin-bottom:1.5rem;">
-          Professional UE5 gameplay engineer with 3 years of hands-on experience
-          shipping AI and multiplayer systems for a live extraction shooter —
-          and now building combat, enemy AI, and GAS progression systems as a
-          contract and freelance engineer for Lost Boys Interactive and Studio Revive.
-          I specialize in C++ gameplay architecture, server-authoritative networking,
-          and scalable NPC behavior — with a natural instinct for what feels
-          <span class="orange">fun</span> and a relentless drive to make systems that are
-          both satisfying to play and built to scale.
-          I care deeply about the intersection of engineering and design, and bring
-          that perspective into every system I build.
-          Engineers, designers, and artists I've shipped with have consistently
-          described me as someone who raises the quality of the work around them —
-          and I'm currently looking for my next role.
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Michael R. Hall — Gameplay Engineer</title>
+    <meta
+      name="description"
+      content="UE5 gameplay &amp; AI systems engineer. C++, multiplayer, Behavior Trees."
+    />
+    <meta property="og:title" content="Michael R. Hall — Gameplay Engineer" />
+    <meta
+      property="og:description"
+      content="UE5 gameplay &amp; AI systems engineer. C++, multiplayer, Behavior Trees."
+    />
+    <meta property="og:url" content="https://michael-hall.dev" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://michael-hall.dev/assets/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap bar">
+      <a class="bar-name" href="#top">Michael R. Hall</a>
+      <nav class="links" aria-label="Main">
+        <a href="#work">Projects</a><a href="#about">About</a
+        ><a href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank" rel="noopener"
+          >LinkedIn</a
+        ><a href="https://github.com/michaelrhall12345" target="_blank" rel="noopener">GitHub</a
+        ><a href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank" rel="noopener"
+          >Fiverr</a
+        ><a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </div>
+    <header class="hero">
+      <svg
+        class="scene"
+        viewBox="0 0 1600 900"
+        preserveAspectRatio="xMidYMax slice"
+        role="img"
+        aria-label="A sterile office with a lit ceiling grid. Inside it are a lawn, a row of ranch houses, grazing goats, a waving man and an orange planet touching the ceiling."
+      >
+        <image href="assets/art/room.webp" width="1600" height="900" />
+        <circle class="signs" cx="1236" cy="440" r="240" fill="#0c7476" opacity=".2" />
+        <image class="planet" href="assets/art/planet.webp" x="930" y="146" width="520" height="520" />
+        <image class="signs" href="assets/art/exit.webp" x="820" y="120" width="120" height="240" />
+        <g class="bob">
+          <image href="assets/art/rocket-car.webp" x="1255" y="236" width="270" height="113" />
+        </g>
+        <image href="assets/art/turf.webp" width="1600" height="900" />
+        <g class="man">
+          <image href="assets/art/neighbor.webp" width="120" height="260" />
+          <g class="wave"><image href="assets/art/neighbor-arm.webp" width="120" height="260" /></g>
+        </g>
+      </svg>
+      <div class="wrap hero-text" id="top">
+        <h1><span>Hey, I'm</span> Michael.</h1>
+        <p>
+          Professional UE5 gameplay engineer with 3 years of hands-on experience shipping AI and multiplayer
+          systems.
         </p>
-
-        <!-- #4: group labels orange, skill tags black with orange hover -->
-        <div class="tag-section">
-          <div class="tag-group">
-            <span class="tag-group-label-orange">// platforms &amp; languages</span>
-            <span class="tag tag-skill">C++</span>
-            <span class="tag tag-skill">Unreal Engine 5</span>
-            <span class="tag tag-skill">Blueprint</span>
-          </div>
-          <div class="tag-divider"></div>
-          <div class="tag-group">
-            <span class="tag-group-label-orange">// specializations</span>
-            <span class="tag tag-skill">Multiplayer</span>
-            <span class="tag tag-skill">AI Systems</span>
-            <span class="tag tag-skill">GAS</span>
-            <span class="tag tag-skill">Behavior Trees</span>
-            <span class="tag tag-skill">Server Auth</span>
-          </div>
-          <div class="tag-divider"></div>
-          <div class="tag-group">
-            <span class="tag-group-label-orange">// qualifications</span>
-            <span class="tag tag-skill">B.S. Computer Science</span>
-            <span class="tag tag-skill">Software Engineering</span>
-            <span class="tag tag-skill">Upsilon Pi Epsilon</span>
-            <span class="tag tag-skill">3.7+ GPA</span>
-            <span class="tag tag-skill">Bellevue University '26</span>
-          </div>
+        <div class="hero-actions">
+          <a class="btn" href="#work">See my projects</a
+          ><a class="btn btn-light" href="assets/resume.pdf" target="_blank" rel="noopener">Read my resume</a>
         </div>
       </div>
-
-      <div class="stat-block">
-        <div class="stat-title">// sys.profile</div>
-        <div class="stat-row">
-          <span class="stat-key">exp</span>
-          <span class="stat-val">3yr UE5</span>
+    </header>
+    <main>
+      <section class="work" id="work">
+        <div class="wrap">
+          <h2 class="smear" role="img" aria-label="Projects">
+            <svg class="smear-end" viewBox="0 0 7056 1643" style="aspect-ratio: 7056/1643">
+              <path
+                d="M117 907.0 119 496.0V79.0Q121 78.0 138 78.0H175Q196 78.0 207 76.0L331 71.0Q379 69.0 405 69.0H564L858 62.0Q918 62.0 990 67.0H997Q1031 65.0 1040 65.0Q1240 65.0 1382 192.0Q1451 253.0 1491.0 349.0Q1531 445.0 1531.0 547.5Q1531 650.0 1510.0 722.0Q1489 794.0 1456 844.0Q1324 1046.0 945 1080.0L729 1089.0Q719 1329.0 719 1462.0L720 1493.0V1574.0Q716 1588.0 705 1593.0L134 1602.0Q117 1554.0 117 1448.0ZM992 478.0Q952 373.0 780 366.0Q755 365.0 711 365.0Q699 365.0 696 660.0L694 735.0L697 795.0Q820 793.0 913.5 743.0Q1007 693.0 1007 561.0Q1007 505.0 992 478.0ZM2086 64.0 2407 61.0Q2509 61.0 2592 65.0Q2815 71.0 2931.5 170.0Q3048 269.0 3048 449.0Q3048 574.0 2975.0 662.5Q2902 751.0 2762 818.0Q2984 888.0 3031 1158.0Q3042 1217.0 3048.5 1293.0Q3055 1369.0 3059 1395.0L3069 1446.0Q3085 1536.0 3097 1576.0L3093 1579.0Q2923 1590.0 2782.5 1590.0Q2642 1590.0 2534 1585.0H2528Q2497 1585.0 2462 1290.0L2457 1247.0Q2453 1137.0 2418.5 1099.0Q2384 1061.0 2299 1061.0L2286 1062.0H2233V1366.0L2234 1398.0V1581.0Q2231 1591.0 2219 1593.0Q2109 1597.0 1908.5 1597.0Q1708 1597.0 1644 1598.0L1638 1596.0L1636 1597.0Q1634 1597.0 1630 1594.0L1632 1504.0L1631 1474.0L1635 1059.0V986.0L1636 911.0L1637 652.0L1638 618.0L1635 391.0Q1635 391.0 1639 72.0Q1639 64.0 1696 64.0L1760 65.0H1821L1948 66.0ZM3103 1573.0 3098 1576.0V1574.0Q3098 1573.0 3103 1573.0ZM3098 1576.0V1577.0Q3097 1577.0 3097 1576.0ZM2456 390.0Q2396 364.0 2296 364.0H2238Q2227 380.0 2227.0 532.5Q2227 685.0 2232 737.0Q2545 730.0 2545 521.0Q2545 432.0 2456 390.0ZM3698 808.0Q3698 809.0 3697 813.0V816.0Q3693 858.0 3693.0 910.0Q3693 962.0 3701.5 1020.0Q3710 1078.0 3729.5 1136.0Q3749 1194.0 3790 1230.0Q3834 1268.0 3888.5 1268.0Q3943 1268.0 3980.5 1252.5Q4018 1237.0 4043.5 1213.0Q4069 1189.0 4088 1148.0Q4136 1039.0 4136 810.0Q4136 577.0 4082.5 483.5Q4029 390.0 3921 390.0Q3867 390.0 3826.5 416.0Q3786 442.0 3765.5 470.0Q3745 498.0 3723.5 589.0Q3702 680.0 3702 757.0ZM3123 816.0 3125 794.0Q3137 669.0 3157.0 572.5Q3177 476.0 3222 392.0Q3329 207.0 3520.5 111.5Q3712 16.0 3933.5 16.0Q4155 16.0 4336 105.0Q4444 158.0 4505 239.0Q4622 385.0 4659.0 508.0Q4696 631.0 4696 792.0Q4696 1150.0 4548 1338.0L4502 1399.0Q4409 1507.0 4239.0 1565.5Q4069 1624.0 3902 1626.0Q3616 1626.0 3433 1506.0Q3123 1305.0 3123 816.0ZM4863 1071.0 4983 1072.0H5018L5031 1071.0L5200 1074.0Q5245 1077.0 5250 1130.0Q5252 1151.0 5255 1172.0Q5262 1222.0 5327.5 1222.0Q5393 1222.0 5411 1160.0Q5424 1112.0 5424 1046.0V1020.0H5421L5417 878.0Q5413 739.0 5413.0 467.0Q5413 195.0 5417 73.0L5416 72.0Q5416 64.0 5422 60.0L5435 58.0L5484 59.0H5850L5923 58.0H6021Q6029 58.0 6033 67.0Q6031 89.0 6031 134.0V150.0L6030 167.0L6028 218.0Q6021 408.0 6021 782.0V892.0Q6021 1033.0 6020.0 1127.5Q6019 1222.0 5973.5 1316.5Q5928 1411.0 5859.5 1467.5Q5791 1524.0 5701 1561.0Q5542 1626.0 5369.0 1626.0Q5196 1626.0 5080 1591.0Q4977 1565.0 4909.5 1511.5Q4842 1458.0 4805 1410.0Q4723 1302.0 4723 1144.0V1118.0L4722 1106.0Q4722 1067.0 4734 1067.0ZM6230 330.0 6225 67.0Q6226 67.0 6232 70.0Q6992 57.0 7377 56.0Q7381 58.0 7383 62.0V344.0Q7383 385.0 7381 411.0Q7376 427.0 7322 427.0H7315Q7073 427.0 6811 419.0Q6811 428.0 6808.5 451.0Q6806 474.0 6805 484.0L6800 522.0Q6795 560.0 6793 654.0L7103 647.0Q7183 645.0 7219 645.0H7235Q7296 645.0 7315.0 648.5Q7334 652.0 7334 669.0L7333 677.0V701.0L7338 958.0L7337 959.0V958.0Q7033 973.0 6851 973.0H6804V1215.0L7347 1198.0Q7392 1198.0 7404 1211.0Q7403 1237.0 7403 1285.0L7410 1557.0Q7410 1582.0 7388 1586.0L7056 1583.0Q6958 1583.0 6666 1590.0L6502 1594.0Q6328 1600.0 6244 1600.0L6241 1598.0H6242Q6232 1588.0 6223 1579.0V1544.0L6229 475.0ZM7471 771.0Q7495 543.0 7551 428.0Q7658 206.0 7870 113.0Q8059 30.0 8281 30.0Q8653 30.0 8824 234.0Q8927 355.0 8943 535.0L8952 629.0Q8935 645.0 8737 645.0L8578 643.0H8565L8478 641.0L8454 642.0H8434Q8406 642.0 8391.5 560.0Q8377 478.0 8347.5 451.5Q8318 425.0 8279.0 425.0Q8240 425.0 8210.5 439.0Q8181 453.0 8162.0 472.5Q8143 492.0 8130 528.0Q8106 590.0 8101.0 659.5Q8096 729.0 8096 815.0V839.0L8092 940.0Q8092 1216.0 8248 1222.0Q8288 1222.0 8304 1208.0Q8347 1170.0 8379 1055.0Q8386 1031.0 8396 1016.0H8434L8480 1017.0H8642L8691 1016.0L8786 1017.0H8844L8903 1018.0H8943Q8955 1019.0 8960 1039.0L8957 1072.0Q8948 1190.0 8902 1286.0Q8817 1462.0 8634.5 1547.5Q8452 1633.0 8234 1633.0Q7853 1633.0 7662.0 1408.0Q7471 1183.0 7471 771.0ZM10315 433.0Q10315 466.0 10308 466.0Q10308 466.0 9946 463.0Q9944 560.0 9944.0 766.0Q9944 972.0 9945 1052.0L9949 1582.0Q9944 1596.0 9929 1597.0L9718 1594.0L9717 1595.0L9651 1594.0H9468Q9394 1594.0 9357 1595.0L9340 1580.0Q9339 1579.0 9327 1564.0Q9327 1476.0 9334 1173.0L9345 641.0L9343 616.0Q9336 517.0 9329.5 498.5Q9323 480.0 9304.0 478.5Q9285 477.0 9276 477.0L9236 479.0L8988 475.0Q8975 449.0 8975 358.0L8977 270.0V243.0Q8976 83.0 8974 72.0Q8976 72.0 8982 74.0L10255 63.0Q10294 63.0 10304.0 68.5Q10314 74.0 10314 89.0V353.0ZM10358 1155.0 10887 1146.0Q10907 1146.0 10920.5 1180.0Q10934 1214.0 10947 1234.0Q10978 1282.0 11049.5 1282.0Q11121 1282.0 11165.0 1248.5Q11209 1215.0 11209.0 1162.0Q11209 1109.0 11182.0 1089.5Q11155 1070.0 11123.0 1051.5Q11091 1033.0 11028.5 1023.0Q10966 1013.0 10960 1011.0H10962L10905 996.0Q10850 986.0 10813 974.0Q10574 910.0 10467.5 813.0Q10361 716.0 10361 552.0Q10361 433.0 10405.0 338.0Q10449 243.0 10520 183.0Q10725 10.0 11086 10.0Q11373 10.0 11537 114.0H11536Q11641 190.0 11680.0 263.5Q11719 337.0 11729 445.0L11703 471.0Q11440 481.0 11237 481.0Q11176 481.0 11164 445.0Q11159 430.0 11153 415.0Q11139 379.0 11063 379.0H11059Q11000 379.0 10958.0 406.5Q10916 434.0 10915.5 460.0Q10915 486.0 10926.5 503.0Q10938 520.0 10951.0 530.0Q10964 540.0 10991.0 550.5Q11018 561.0 11031.5 564.5Q11045 568.0 11074 576.0L11109 585.0Q11130 591.0 11231.5 615.0Q11333 639.0 11401 661.0V660.0Q11614 732.0 11691.5 839.5Q11769 947.0 11769 1090.0Q11769 1471.0 11314 1584.0Q11182 1617.0 11032 1631.0Q10848 1631.0 10668.0 1577.0Q10488 1523.0 10427 1401.0Q10386 1342.0 10372.0 1292.5Q10358 1243.0 10349 1154.0Q10352 1155.0 10358 1155.0Z"
+              /></svg
+            ><svg class="smear-mid" viewBox="0 0 1 1643" preserveAspectRatio="none">
+              <rect width="1" y="1207.1" height="375.9" />
+              <rect width="1" y="648.1" height="321.4" />
+              <rect width="1" y="58.2" height="366.6" /></svg
+            ><svg class="smear-end" viewBox="7056 0 4724 1643" style="aspect-ratio: 4724/1643">
+              <path
+                d="M117 907.0 119 496.0V79.0Q121 78.0 138 78.0H175Q196 78.0 207 76.0L331 71.0Q379 69.0 405 69.0H564L858 62.0Q918 62.0 990 67.0H997Q1031 65.0 1040 65.0Q1240 65.0 1382 192.0Q1451 253.0 1491.0 349.0Q1531 445.0 1531.0 547.5Q1531 650.0 1510.0 722.0Q1489 794.0 1456 844.0Q1324 1046.0 945 1080.0L729 1089.0Q719 1329.0 719 1462.0L720 1493.0V1574.0Q716 1588.0 705 1593.0L134 1602.0Q117 1554.0 117 1448.0ZM992 478.0Q952 373.0 780 366.0Q755 365.0 711 365.0Q699 365.0 696 660.0L694 735.0L697 795.0Q820 793.0 913.5 743.0Q1007 693.0 1007 561.0Q1007 505.0 992 478.0ZM2086 64.0 2407 61.0Q2509 61.0 2592 65.0Q2815 71.0 2931.5 170.0Q3048 269.0 3048 449.0Q3048 574.0 2975.0 662.5Q2902 751.0 2762 818.0Q2984 888.0 3031 1158.0Q3042 1217.0 3048.5 1293.0Q3055 1369.0 3059 1395.0L3069 1446.0Q3085 1536.0 3097 1576.0L3093 1579.0Q2923 1590.0 2782.5 1590.0Q2642 1590.0 2534 1585.0H2528Q2497 1585.0 2462 1290.0L2457 1247.0Q2453 1137.0 2418.5 1099.0Q2384 1061.0 2299 1061.0L2286 1062.0H2233V1366.0L2234 1398.0V1581.0Q2231 1591.0 2219 1593.0Q2109 1597.0 1908.5 1597.0Q1708 1597.0 1644 1598.0L1638 1596.0L1636 1597.0Q1634 1597.0 1630 1594.0L1632 1504.0L1631 1474.0L1635 1059.0V986.0L1636 911.0L1637 652.0L1638 618.0L1635 391.0Q1635 391.0 1639 72.0Q1639 64.0 1696 64.0L1760 65.0H1821L1948 66.0ZM3103 1573.0 3098 1576.0V1574.0Q3098 1573.0 3103 1573.0ZM3098 1576.0V1577.0Q3097 1577.0 3097 1576.0ZM2456 390.0Q2396 364.0 2296 364.0H2238Q2227 380.0 2227.0 532.5Q2227 685.0 2232 737.0Q2545 730.0 2545 521.0Q2545 432.0 2456 390.0ZM3698 808.0Q3698 809.0 3697 813.0V816.0Q3693 858.0 3693.0 910.0Q3693 962.0 3701.5 1020.0Q3710 1078.0 3729.5 1136.0Q3749 1194.0 3790 1230.0Q3834 1268.0 3888.5 1268.0Q3943 1268.0 3980.5 1252.5Q4018 1237.0 4043.5 1213.0Q4069 1189.0 4088 1148.0Q4136 1039.0 4136 810.0Q4136 577.0 4082.5 483.5Q4029 390.0 3921 390.0Q3867 390.0 3826.5 416.0Q3786 442.0 3765.5 470.0Q3745 498.0 3723.5 589.0Q3702 680.0 3702 757.0ZM3123 816.0 3125 794.0Q3137 669.0 3157.0 572.5Q3177 476.0 3222 392.0Q3329 207.0 3520.5 111.5Q3712 16.0 3933.5 16.0Q4155 16.0 4336 105.0Q4444 158.0 4505 239.0Q4622 385.0 4659.0 508.0Q4696 631.0 4696 792.0Q4696 1150.0 4548 1338.0L4502 1399.0Q4409 1507.0 4239.0 1565.5Q4069 1624.0 3902 1626.0Q3616 1626.0 3433 1506.0Q3123 1305.0 3123 816.0ZM4863 1071.0 4983 1072.0H5018L5031 1071.0L5200 1074.0Q5245 1077.0 5250 1130.0Q5252 1151.0 5255 1172.0Q5262 1222.0 5327.5 1222.0Q5393 1222.0 5411 1160.0Q5424 1112.0 5424 1046.0V1020.0H5421L5417 878.0Q5413 739.0 5413.0 467.0Q5413 195.0 5417 73.0L5416 72.0Q5416 64.0 5422 60.0L5435 58.0L5484 59.0H5850L5923 58.0H6021Q6029 58.0 6033 67.0Q6031 89.0 6031 134.0V150.0L6030 167.0L6028 218.0Q6021 408.0 6021 782.0V892.0Q6021 1033.0 6020.0 1127.5Q6019 1222.0 5973.5 1316.5Q5928 1411.0 5859.5 1467.5Q5791 1524.0 5701 1561.0Q5542 1626.0 5369.0 1626.0Q5196 1626.0 5080 1591.0Q4977 1565.0 4909.5 1511.5Q4842 1458.0 4805 1410.0Q4723 1302.0 4723 1144.0V1118.0L4722 1106.0Q4722 1067.0 4734 1067.0ZM6230 330.0 6225 67.0Q6226 67.0 6232 70.0Q6992 57.0 7377 56.0Q7381 58.0 7383 62.0V344.0Q7383 385.0 7381 411.0Q7376 427.0 7322 427.0H7315Q7073 427.0 6811 419.0Q6811 428.0 6808.5 451.0Q6806 474.0 6805 484.0L6800 522.0Q6795 560.0 6793 654.0L7103 647.0Q7183 645.0 7219 645.0H7235Q7296 645.0 7315.0 648.5Q7334 652.0 7334 669.0L7333 677.0V701.0L7338 958.0L7337 959.0V958.0Q7033 973.0 6851 973.0H6804V1215.0L7347 1198.0Q7392 1198.0 7404 1211.0Q7403 1237.0 7403 1285.0L7410 1557.0Q7410 1582.0 7388 1586.0L7056 1583.0Q6958 1583.0 6666 1590.0L6502 1594.0Q6328 1600.0 6244 1600.0L6241 1598.0H6242Q6232 1588.0 6223 1579.0V1544.0L6229 475.0ZM7471 771.0Q7495 543.0 7551 428.0Q7658 206.0 7870 113.0Q8059 30.0 8281 30.0Q8653 30.0 8824 234.0Q8927 355.0 8943 535.0L8952 629.0Q8935 645.0 8737 645.0L8578 643.0H8565L8478 641.0L8454 642.0H8434Q8406 642.0 8391.5 560.0Q8377 478.0 8347.5 451.5Q8318 425.0 8279.0 425.0Q8240 425.0 8210.5 439.0Q8181 453.0 8162.0 472.5Q8143 492.0 8130 528.0Q8106 590.0 8101.0 659.5Q8096 729.0 8096 815.0V839.0L8092 940.0Q8092 1216.0 8248 1222.0Q8288 1222.0 8304 1208.0Q8347 1170.0 8379 1055.0Q8386 1031.0 8396 1016.0H8434L8480 1017.0H8642L8691 1016.0L8786 1017.0H8844L8903 1018.0H8943Q8955 1019.0 8960 1039.0L8957 1072.0Q8948 1190.0 8902 1286.0Q8817 1462.0 8634.5 1547.5Q8452 1633.0 8234 1633.0Q7853 1633.0 7662.0 1408.0Q7471 1183.0 7471 771.0ZM10315 433.0Q10315 466.0 10308 466.0Q10308 466.0 9946 463.0Q9944 560.0 9944.0 766.0Q9944 972.0 9945 1052.0L9949 1582.0Q9944 1596.0 9929 1597.0L9718 1594.0L9717 1595.0L9651 1594.0H9468Q9394 1594.0 9357 1595.0L9340 1580.0Q9339 1579.0 9327 1564.0Q9327 1476.0 9334 1173.0L9345 641.0L9343 616.0Q9336 517.0 9329.5 498.5Q9323 480.0 9304.0 478.5Q9285 477.0 9276 477.0L9236 479.0L8988 475.0Q8975 449.0 8975 358.0L8977 270.0V243.0Q8976 83.0 8974 72.0Q8976 72.0 8982 74.0L10255 63.0Q10294 63.0 10304.0 68.5Q10314 74.0 10314 89.0V353.0ZM10358 1155.0 10887 1146.0Q10907 1146.0 10920.5 1180.0Q10934 1214.0 10947 1234.0Q10978 1282.0 11049.5 1282.0Q11121 1282.0 11165.0 1248.5Q11209 1215.0 11209.0 1162.0Q11209 1109.0 11182.0 1089.5Q11155 1070.0 11123.0 1051.5Q11091 1033.0 11028.5 1023.0Q10966 1013.0 10960 1011.0H10962L10905 996.0Q10850 986.0 10813 974.0Q10574 910.0 10467.5 813.0Q10361 716.0 10361 552.0Q10361 433.0 10405.0 338.0Q10449 243.0 10520 183.0Q10725 10.0 11086 10.0Q11373 10.0 11537 114.0H11536Q11641 190.0 11680.0 263.5Q11719 337.0 11729 445.0L11703 471.0Q11440 481.0 11237 481.0Q11176 481.0 11164 445.0Q11159 430.0 11153 415.0Q11139 379.0 11063 379.0H11059Q11000 379.0 10958.0 406.5Q10916 434.0 10915.5 460.0Q10915 486.0 10926.5 503.0Q10938 520.0 10951.0 530.0Q10964 540.0 10991.0 550.5Q11018 561.0 11031.5 564.5Q11045 568.0 11074 576.0L11109 585.0Q11130 591.0 11231.5 615.0Q11333 639.0 11401 661.0V660.0Q11614 732.0 11691.5 839.5Q11769 947.0 11769 1090.0Q11769 1471.0 11314 1584.0Q11182 1617.0 11032 1631.0Q10848 1631.0 10668.0 1577.0Q10488 1523.0 10427 1401.0Q10386 1342.0 10372.0 1292.5Q10358 1243.0 10349 1154.0Q10352 1155.0 10358 1155.0Z"
+              />
+            </svg>
+          </h2>
+          <ul class="work-grid">
+            <li>
+              <a class="card" href="projects/no-mans-land.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/no-mans-land.webp"
+                    width="1200"
+                    height="900"
+                    alt="A cheerful man waves by a picket fence under a huge moon; his shadow is a werewolf"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>No Man's Land</h3>
+                <span class="card-kind">Contract</span>
+                <p>
+                  Lost Boys Interactive. Sole engineer on the investor-demo combat overhaul, now in post-demo
+                  production. Lock-on, motion warping, enemy AI.
+                </p>
+                <p class="uses">
+                  Soft Lock-On, Motion Warping, State Harness, Enemy AI, Behavior Trees, C++
+                </p></a
+              >
+            </li>
+            <li>
+              <a class="card" href="projects/alter-online.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/alter-online.webp"
+                    width="1200"
+                    height="900"
+                    alt="Three friendly creatures on pedestals, each larger and stranger than the last"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>Alter: Online</h3>
+                <span class="card-kind">Freelance</span>
+                <p>
+                  Studio Revive. UE5.7 + GAS. Multi-axis morph and stat progression for companion creatures,
+                  driven by what players feed them.
+                </p>
+                <p class="uses">GAS, Morph Targets, Data Assets, Interaction, UE 5.7, C++</p></a
+              >
+            </li>
+            <li>
+              <a class="card" href="projects/reaper-actual.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/reaper-actual.webp"
+                    width="1200"
+                    height="900"
+                    alt="A rocket-shaped sentry turret watering a suburban lawn"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>Reaper Actual</h3>
+                <span class="card-kind">Professional</span>
+                <p>
+                  Live extraction shooter. AI ticketing subsystem, auto turret, Smart Object patrol framework,
+                  Blueprint-to-C++ migrations.
+                </p>
+                <p class="uses">Behavior Trees, EQS, Smart Objects, Wwise, Replication, C++, GAS</p></a
+              >
+            </li>
+            <li>
+              <a class="card" href="projects/tooth-and-nail.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/tooth-and-nail.webp"
+                    width="1200"
+                    height="900"
+                    alt="A wide toothpaste-ad grin losing a tooth to a boxing glove"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>Tooth &amp; Nail</h3>
+                <span class="card-kind">In Dev</span>
+                <p>
+                  Multiplayer martial arts fighter. Directional guard, posture system, server-auth combat
+                  pipeline. Active devlog.
+                </p>
+                <p class="uses">
+                  Combat Pipeline, Server Auth, Guard States, Animation BPs, Posture System
+                </p></a
+              >
+            </li>
+            <li>
+              <a class="card" href="projects/llm-npc-plugin.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/llm-npc-plugin.webp"
+                    width="1200"
+                    height="900"
+                    alt="A man in a suit with a smiling television for a head"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>LLM NPC Plugin</h3>
+                <span class="card-kind">Plugin</span>
+                <p>
+                  UE5 plugin integrating GPT-driven NPC dialogue with tunable personality and behavioral data
+                  assets. OpenAI API integration.
+                </p>
+                <p class="uses">OpenAI API, C++, Plugin Arch, Data Assets, NPC Design</p></a
+              >
+            </li>
+            <li>
+              <a class="card" href="projects/playable-demos.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/playable-demos.webp"
+                    width="1200"
+                    height="900"
+                    alt="A drive-in cinema where every car faces away from the screen"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>Playable Demos</h3>
+                <span class="card-kind">Playable</span>
+                <p>
+                  Stay A While &amp; CyberSekiro. Shipped builds on itch.io. C++ combat, parry systems,
+                  capstone team lead.
+                </p>
+                <p class="uses">Parry Systems, Lock-on, Blendspaces, Hit Detection, Team Lead</p></a
+              >
+            </li>
+          </ul>
         </div>
-        <div class="stat-row">
-          <span class="stat-key">role</span>
-          <span class="stat-val">Gameplay Eng.</span>
-        </div>
-        <div class="stat-row">
-          <span class="stat-key">engine</span>
-          <span class="stat-val">Unreal 5</span>
-        </div>
-        <div class="stat-divider-inner"></div>
-        <div class="stat-row">
-          <span class="stat-key">location</span>
-          <span class="stat-val">Chicago, IL</span>
-        </div>
-        <div class="avail-badge">
-          <span class="avail-dot"></span>
-          <span class="avail-text">Available</span>
-        </div>
-      </div>
-
-    </section>
-
-    <hr class="divider" />
-
-    <!-- ===================== PROJECT LOG ===================== -->
-    <!-- #7: SYS-003 is now LLM NPC Plugin, multiplayer plugin folded into T&N -->
-    <section id="work">
-
-      <div class="section-head">
-        <span class="section-label">// project.log</span>
-        <div class="section-line"></div>
-      </div>
-
-      <div class="projects-layout">
-
-        <div class="project-grid">
-
-          <a class="card" data-project="NML"
-             href="projects/no-mans-land.html">
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-001</span>
-                <span class="card-badge">Contract</span>
-              </div>
-              <div class="card-title">No Man's Land</div>
-              <div class="card-desc">Lost Boys Interactive. Sole engineer on the investor-demo combat overhaul, now in post-demo production. Lock-on, motion warping, enemy AI.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">UE5</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Combat</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">AI</span>
-                </div>
-                <span class="card-arrow">→</span>
-              </div>
+      </section>
+      <section class="about" id="about">
+        <div class="wrap">
+          <div class="about-grid">
+            <div class="window">
+              <img
+                src="assets/art/elevator.webp"
+                width="1300"
+                height="1300"
+                loading="lazy"
+                alt="Elevator doors in a wood-paneled lobby open onto a sunlit ocean that spills across the carpet, while a man with a briefcase and two flamingos wait to board"
+              />
             </div>
-          </a>
-
-          <a class="card" data-project="ALT"
-             href="projects/alter-online.html">
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-002</span>
-                <span class="card-badge">Freelance</span>
-              </div>
-              <div class="card-title">Alter: Online</div>
-              <div class="card-desc">Studio Revive. UE5.7 + GAS. Multi-axis morph and stat progression for companion creatures, driven by what players feed them.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">UE5</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">GAS</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Progression</span>
+            <div class="about-text">
+              <h2>Satisfying to play, built to scale</h2>
+              <p>
+                My hands-on experience comes from shipping AI and multiplayer systems for a live extraction
+                shooter. Now I'm building combat, enemy AI, and GAS progression systems as a contract and
+                freelance engineer for Lost Boys Interactive and Studio Revive.
+              </p>
+              <p>
+                I specialize in C++ gameplay architecture, server-authoritative networking, and scalable NPC
+                behavior, with a natural instinct for what feels fun and a relentless drive to make systems
+                that are both satisfying to play and built to scale.
+              </p>
+              <p>
+                I care deeply about the intersection of engineering and design, and bring that perspective
+                into every system I build. Engineers, designers, and artists I've shipped with have
+                consistently described me as someone who raises the quality of the work around them.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>Experience</dt>
+                  <dd>3 years in UE5</dd>
                 </div>
-                <span class="card-arrow">→</span>
-              </div>
+                <div>
+                  <dt>Location</dt>
+                  <dd>Chicago, IL</dd>
+                </div>
+                <div>
+                  <dt>Status</dt>
+                  <dd>Available</dd>
+                </div>
+              </dl>
             </div>
-          </a>
-
-          <a class="card" data-project="RA"
-             href="projects/reaper-actual.html">
-            <div class="card-bg" style="background-image:url('assets/images/ra-thumb.jpg');"></div>
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-003</span>
-                <span class="card-badge">Professional</span>
-              </div>
-              <div class="card-title">Reaper Actual</div>
-              <div class="card-desc">Live extraction shooter. AI ticketing subsystem, auto turret, Smart Object patrol framework, Blueprint-to-C++ migrations.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">UE5</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">C++</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Multiplayer</span>
-                </div>
-                <span class="card-arrow">→</span>
-              </div>
+          </div>
+          <div class="skills">
+            <div>
+              <h3>Platforms and languages</h3>
+              <ul>
+                <li>C++</li>
+                <li>Unreal Engine 5</li>
+                <li>Blueprint</li>
+              </ul>
             </div>
-          </a>
-
-          <a class="card" data-project="TN"
-             href="projects/tooth-and-nail.html">
-            <div class="card-bg" style="background-image:url('assets/images/tn-thumb.jpg');"></div>
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-004</span>
-                <span class="card-badge">In Dev</span>
-              </div>
-              <div class="card-title">Tooth &amp; Nail</div>
-              <div class="card-desc">Multiplayer martial arts fighter. Directional guard, posture system, server-auth combat pipeline. Active devlog.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">UE5</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Combat</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Devlog</span>
-                </div>
-                <span class="card-arrow">→</span>
-              </div>
+            <div>
+              <h3>Specializations</h3>
+              <ul>
+                <li>Multiplayer</li>
+                <li>AI Systems</li>
+                <li>GAS</li>
+                <li>Behavior Trees</li>
+                <li>Server Auth</li>
+              </ul>
             </div>
-          </a>
-
-          <a class="card" data-project="LLM"
-             href="projects/llm-npc-plugin.html">
-            <div class="card-bg" style="background-image:url('assets/images/llm-thumb.jpg');"></div>
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-005</span>
-                <span class="card-badge">Plugin</span>
-              </div>
-              <div class="card-title">LLM NPC Plugin</div>
-              <div class="card-desc">UE5 plugin integrating GPT-driven NPC dialogue with tunable personality and behavioral data assets. OpenAI API integration.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">Plugin</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">OpenAI</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">C++</span>
-                </div>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-          <a class="card" data-project="DEMOS"
-             href="projects/playable-demos.html">
-            <div class="card-bg" style="background-image:url('assets/images/demos-thumb.jpg');"></div>
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-006</span>
-                <span class="card-badge">Playable</span>
-              </div>
-              <div class="card-title">Playable Demos</div>
-              <div class="card-desc">Stay A While &amp; CyberSekiro. Shipped builds on itch.io. C++ combat, parry systems, capstone team lead.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">itch.io</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">C++</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Combat</span>
-                </div>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-        </div>
-
-        <!-- preview panel -->
-        <div class="preview-panel">
-          <div class="preview-panel-label">// project.detail</div>
-          <div class="preview-body">
-            <div class="preview-hint" id="preview-hint">hover a project<br>for more information</div>
-            <div class="preview-content" id="preview-content">
-              <div class="preview-project-name" id="preview-name"></div>
-              <div class="preview-divider"></div>
-              <div class="preview-desc" id="preview-desc"></div>
-              <div>
-                <div class="preview-skill-label">// systems used</div>
-                <div class="preview-tags" id="preview-tags">
-                  <span class="preview-tag">C++</span>
-                  <span class="preview-tag">Unreal Engine 5</span>
-                  <span class="preview-tag">GAS</span>
-                  <span class="preview-tag">Blueprint</span>
-                  <span class="preview-tag">Behavior Trees</span>
-                  <span class="preview-tag">EQS</span>
-                  <span class="preview-tag">Smart Objects</span>
-                  <span class="preview-tag">Replication</span>
-                  <span class="preview-tag">Motion Warping</span>
-                  <span class="preview-tag">Git</span>
-                  <span class="preview-tag">Perforce</span>
-                  <span class="preview-tag">Wwise</span>
-                </div>
-              </div>
-              <div class="preview-cta" id="preview-cta"></div>
+            <div>
+              <h3>Qualifications</h3>
+              <ul>
+                <li>B.S. Computer Science</li>
+                <li>Software Engineering</li>
+                <li>Upsilon Pi Epsilon</li>
+                <li>3.7+ GPA</li>
+                <li>Bellevue University '26</li>
+              </ul>
             </div>
           </div>
         </div>
-
-      </div>
-
-    </section>
-
-    <hr class="divider" />
-
-    <!-- ===================== AVAILABLE FOR ===================== -->
-    <!-- #6: reframed — full-time primary, freelance and consult secondary -->
-    <section id="available" style="margin-bottom:2.5rem;">
-
-      <div class="section-head">
-        <span class="section-label" style="color:var(--orange);">
-          <span class="avail-dot" style="margin-right:6px;"></span>// available.for
-        </span>
-        <div class="section-line"></div>
-      </div>
-
-      <div class="services-grid" style="grid-template-columns:1fr 1fr 1fr;">
-        <div class="service-block">
-          <div class="service-num">01 — Primary</div>
-          <div class="service-title">Full-Time Roles</div>
-          <div class="service-desc">Seeking a salaried gameplay engineering position at a studio working on something worth caring about.</div>
+      </section>
+      <section class="hire" id="available">
+        <div class="wrap hire-grid">
+          <div>
+            <h2>I'm looking for my next full-time role</h2>
+            <p>
+              Seeking a salaried gameplay engineering position at a studio working on something worth caring
+              about.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="btn"
+                href="https://www.linkedin.com/in/michael-hall-400491303/"
+                target="_blank"
+                rel="noopener"
+                >Message me on LinkedIn</a
+              ><a class="btn btn-light" href="assets/resume.pdf" target="_blank" rel="noopener"
+                >Read my resume</a
+              >
+            </div>
+          </div>
+          <div class="hire-also">
+            <div>
+              <h3>Freelance Dev</h3>
+              <p>
+                Custom UE5 gameplay features, AI systems, and multiplayer architecture. Available via
+                <a
+                  href="https://www.fiverr.com/michaelhall123?public_mode=true"
+                  target="_blank"
+                  rel="noopener"
+                  >Fiverr</a
+                >.
+              </p>
+            </div>
+            <div>
+              <h3>Consultation</h3>
+              <p>
+                C++ refactors, GAS integration, server-authoritative networking review, and systems
+                architecture.
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="service-block">
-          <div class="service-num">02 — Available</div>
-          <div class="service-title">Freelance Dev</div>
-          <div class="service-desc">Custom UE5 gameplay features, AI systems, and multiplayer architecture. Available via Fiverr.</div>
+      </section>
+    </main>
+    <footer class="foot" id="contact">
+      <div class="wrap">
+        <div class="foot-row">
+          <p class="foot-bye">Have a pleasant day.</p>
+          <nav class="links" aria-label="Contact">
+            <a href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank" rel="noopener"
+              >LinkedIn</a
+            ><a href="https://github.com/michaelrhall12345" target="_blank" rel="noopener">GitHub</a
+            ><a href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank" rel="noopener"
+              >Fiverr</a
+            ><a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+          </nav>
         </div>
-        <div class="service-block">
-          <div class="service-num">03 — Available</div>
-          <div class="service-title">Consultation</div>
-          <div class="service-desc">C++ refactors, GAS integration, server-authoritative networking review, and systems architecture.</div>
-        </div>
+        <p class="foot-copy">michael-hall.dev, 2026</p>
       </div>
-
-    </section>
-
-    <!-- ===================== FOOTER ===================== -->
-    <footer class="footer" id="contact">
-      <div class="footer-links">
-        <a class="footer-link" href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank">LinkedIn</a>
-        <a class="footer-link" href="https://github.com/michaelrhall12345" target="_blank">GitHub</a>
-        <a class="footer-link" href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank">Fiverr</a>
-        <a class="footer-link" href="assets/resume.pdf" target="_blank">Resume</a>
-      </div>
-      <span class="footer-copy">michael-hall.dev // 2026</span>
+      <img
+        class="foot-street"
+        src="assets/art/night-street.webp"
+        width="1600"
+        height="300"
+        alt=""
+        loading="lazy"
+      />
     </footer>
-
-  </div>
-
-  <script src="script.js"></script>
-
-</body>
+  </body>
 </html>
