@@ -10,10 +10,7 @@
   --wall:  #f3f6f2;   /* matches the wall in the artwork */
   --line:  #d3ddd4;
   --ink:   #1d1836;
-  /* the walls get a little darker on each floor down */
-  --floor-1: #e8eee8;
-  --floor-2: #b5d9d5;
-  --floor-3: #8fb5b3;
+  --paint: #bfe0dc;   /* the painted wall in About */
   --full: max(100vw, 60rem);   /* width the lawn and soil art is drawn at */
   --metal: #e2e9e4;
   --quiet: #57566a;
@@ -58,7 +55,7 @@ h3 { font-size: 1.35rem; letter-spacing: -.005em; }
 .work, .about, .hire { padding-top: calc(var(--full) * .07 + var(--space)); background-repeat: no-repeat; background-position: 50% 0, 50% 100%; background-size: var(--full) auto; }
 .about, .hire { margin-top: -3px; }
 .work, .about { padding-bottom: calc(var(--full) * .12 + var(--space)); }
-.work { background-image: url('assets/art/floor-down1.webp'), url('assets/art/floor.webp'); background-color: var(--floor-1); }
+.work { background-image: url('assets/art/floor-down1.webp'), url('assets/art/floor.webp'); }
 .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.5rem 2rem; margin-top: 2.25rem; }
 .card { display: block; text-decoration: none; }
 .art { aspect-ratio: 4 / 3; overflow: hidden; border-radius: .75rem; }
@@ -69,10 +66,9 @@ h3 { font-size: 1.35rem; letter-spacing: -.005em; }
 .card p { margin-top: .5rem; }
 
 /* ---------- about, available ---------- */
-.about { background-image: url('assets/art/floor-down2.webp'), url('assets/art/floor.webp'); background-color: var(--floor-2); }
+.about { background-image: url('assets/art/floor-down2.webp'), url('assets/art/floor.webp'); background-color: var(--paint); }
 .about { padding-bottom: clamp(2.5rem, 5vw, 5rem); }
-.hire { background-image: url('assets/art/floor-down3.webp'); background-color: var(--floor-3); padding-bottom: var(--space); }
-.foot-deep { background: var(--floor-3); }
+.hire { background-image: url('assets/art/floor-down3.webp'); padding-bottom: var(--space); }
 .about .facts dt { color: var(--ink); }
 .about-grid, .hire-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem 2rem; }
 .about-grid { grid-template-columns: 1fr 1.6fr; gap: 2rem clamp(2rem, 6vw, 5.5rem); align-items: center; }
@@ -163,7 +159,7 @@ video { aspect-ratio: 16 / 9; }
   .lift { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
   .lift a { width: auto; }
   .links a { font-size: 1rem; }
-  .room { object-position: 74% 100%; }
+  .room { object-position: 73.4% 100%; }
   .bar .links a[href*='fiverr'] { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
