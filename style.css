@@ -66,7 +66,7 @@ h3 { font-size: 1.35rem; letter-spacing: -.005em; }
 .card p { margin-top: .5rem; }
 
 /* ---------- about, available ---------- */
-.about { background-image: url('assets/art/floor-down2.webp'), url('assets/art/floor-b.webp'); background-color: var(--paint); }
+.about { background-image: url('assets/art/floor-down2.webp'), url('assets/art/floor.webp'); background-color: var(--paint); }
 .about { padding-bottom: clamp(2.5rem, 5vw, 5rem); }
 .hire { background-image: url('assets/art/floor-down3.webp'); padding-bottom: var(--space); }
 .about .facts dt { color: var(--ink); }
