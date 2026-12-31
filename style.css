@@ -10,7 +10,11 @@
   --wall:  #f3f6f2;   /* matches the wall in the artwork */
   --line:  #d3ddd4;
   --ink:   #1d1836;
-  --paint: #bfe0dc;   /* the painted wall in About */
+  /* the walls get a little darker on each floor down */
+  --floor-1: #e8eee8;
+  --floor-2: #b5d9d5;
+  --floor-3: #8fb5b3;
+  --full: max(100vw, 60rem);   /* width the lawn and soil art is drawn at */
   --metal: #e2e9e4;
   --quiet: #57566a;
   --red:   #c93a22;
@@ -51,7 +55,10 @@ h3 { font-size: 1.35rem; letter-spacing: -.005em; }
 .hero p { max-width: 31rem; margin: 1.25rem 0 1.75rem; font-size: 1.3rem; line-height: 1.45; text-wrap: balance; }
 
 /* ---------- projects ---------- */
-.work { padding-block: var(--space); }
+.work, .about, .hire { padding-top: calc(var(--full) * .07 + var(--space)); background-repeat: no-repeat; background-position: 50% 0, 50% 100%; background-size: var(--full) auto; }
+.about, .hire { margin-top: -3px; }
+.work, .about { padding-bottom: calc(var(--full) * .12 + var(--space)); }
+.work { background-image: url('assets/art/floor-down1.webp'), url('assets/art/floor.webp'); background-color: var(--floor-1); }
 .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.5rem 2rem; margin-top: 2.25rem; }
 .card { display: block; text-decoration: none; }
 .art { aspect-ratio: 4 / 3; overflow: hidden; border-radius: .75rem; }
@@ -62,10 +69,11 @@ h3 { font-size: 1.35rem; letter-spacing: -.005em; }
 .card p { margin-top: .5rem; }
 
 /* ---------- about, available ---------- */
-.about { background: url('assets/art/floor.webp') 50% 100% / max(100%, 60rem) auto no-repeat var(--paint); border-top: 1.1rem solid #fff; }
-.about .wrap { padding-top: var(--space); padding-bottom: clamp(2.5rem, 5vw, 5rem); }
+.about { background-image: url('assets/art/floor-down2.webp'), url('assets/art/floor.webp'); background-color: var(--floor-2); }
+.about { padding-bottom: clamp(2.5rem, 5vw, 5rem); }
+.hire { background-image: url('assets/art/floor-down3.webp'); background-color: var(--floor-3); padding-bottom: var(--space); }
+.foot-deep { background: var(--floor-3); }
 .about .facts dt { color: var(--ink); }
-.hire .wrap { padding-block: var(--space); }
 .about-grid, .hire-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem 2rem; }
 .about-grid { grid-template-columns: 1fr 1.6fr; gap: 2rem clamp(2rem, 6vw, 5.5rem); align-items: center; }
 .about-art { width: 100%; }
@@ -155,7 +163,7 @@ video { aspect-ratio: 16 / 9; }
   .lift { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
   .lift a { width: auto; }
   .links a { font-size: 1rem; }
-  .room { object-position: 72.5% 100%; }
+  .room { object-position: 74% 100%; }
   .bar .links a[href*='fiverr'] { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
