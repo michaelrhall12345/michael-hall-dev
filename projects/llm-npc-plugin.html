@@ -1,178 +1,181 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LLM NPC Plugin — Michael R. Hall</title>
-  <link rel="stylesheet" href="../style.css" />
-</head>
-<body>
-
-  <div class="page-wrapper">
-
-    <!-- ===================== NAV ===================== -->
-    <nav class="nav">
-      <div class="nav-logo-inline">
-        <span class="nav-logo-name-lg">Michael R. Hall</span>
-        <span class="nav-logo-divider">//</span>
-        <span class="nav-logo-id-inline">Gameplay Engineer</span>
-      </div>
-      <div class="footer-links">
-        <a class="footer-link" href="../index.html">← Back</a>
-        <a class="footer-link" href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank">LinkedIn</a>
-        <a class="footer-link" href="https://github.com/michaelrhall12345" target="_blank">GitHub</a>
-        <a class="footer-link" href="../assets/resume.pdf" target="_blank">Resume</a>
-      </div>
-    </nav>
-
-    <!-- ===================== PROJECT HERO ===================== -->
-    <section class="project-hero">
-      <div>
-        <div class="project-eyebrow">Solo Dev · UE5 Plugin · OpenAI API</div>
-        <h1 class="project-title">LLM NPC<br><span class="hl">Plugin.</span></h1>
-        <p class="project-summary">
-          A UE5 plugin integrating GPT-driven NPC dialogue with tunable
-          personality profiles and behavioral data assets. NPCs respond
-          dynamically to player input via the OpenAI API — with per-character
-          personality, traits, edge cases, and context windows defined entirely
-          in data assets, keeping all configuration out of code and in the
-          hands of designers.
-        </p>
-        <div class="tag-section">
-          <div class="tag-group">
-            <span class="tag-group-label-orange">// primary</span>
-            <span class="tag tag-skill">C++</span>
-            <span class="tag tag-skill">Unreal Engine 5</span>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LLM NPC Plugin — Michael R. Hall</title>
+    <meta
+      name="description"
+      content="A UE5 plugin integrating GPT-driven NPC dialogue with tunable personality profiles and behavioral data assets."
+    />
+    <meta property="og:title" content="LLM NPC Plugin — Michael R. Hall" />
+    <meta
+      property="og:description"
+      content="A UE5 plugin integrating GPT-driven NPC dialogue with tunable personality profiles and behavioral data assets."
+    />
+    <meta property="og:url" content="https://michael-hall.dev/projects/llm-npc-plugin.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://michael-hall.dev/assets/art/llm-npc-plugin.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="../assets/favicon.png" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <header class="p-top">
+      <div class="wrap">
+        <div class="bar">
+          <a class="bar-name" href="../index.html">Michael R. Hall</a>
+          <nav class="links" aria-label="Main">
+            <a href="../index.html#work">All projects</a
+            ><a href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank" rel="noopener"
+              >LinkedIn</a
+            ><a href="https://github.com/michaelrhall12345" target="_blank" rel="noopener">GitHub</a
+            ><a href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank" rel="noopener"
+              >Fiverr</a
+            ><a href="../assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+          </nav>
+        </div>
+        <div class="p-hero">
+          <div>
+            <p class="p-kind">Solo Dev, UE5 Plugin, OpenAI API</p>
+            <h1>LLM NPC Plugin</h1>
+            <dl class="facts">
+              <div>
+                <dt>Type</dt>
+                <dd>UE5 Plugin</dd>
+              </div>
+              <div>
+                <dt>Engine</dt>
+                <dd>Unreal 5</dd>
+              </div>
+              <div>
+                <dt>API</dt>
+                <dd>OpenAI GPT</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd>In Dev</dd>
+              </div>
+              <div>
+                <dt>Source</dt>
+                <dd>GitHub</dd>
+              </div>
+            </dl>
           </div>
-          <div class="tag-divider"></div>
-          <div class="tag-group">
-            <span class="tag-group-label-orange">// systems &amp; tools</span>
-            <span class="tag tag-skill">OpenAI API</span>
-            <span class="tag tag-skill">Plugin Arch</span>
-            <span class="tag tag-skill">Data Assets</span>
-            <span class="tag tag-skill">HTTP Plugin</span>
-            <span class="tag tag-skill">Blueprint</span>
-            <span class="tag tag-skill">NPC Design</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="stat-block">
-        <div class="stat-title">// project.info</div>
-        <div class="stat-row">
-          <span class="stat-key">type</span>
-          <span class="stat-val">UE5 Plugin</span>
-        </div>
-        <div class="stat-row">
-          <span class="stat-key">engine</span>
-          <span class="stat-val">Unreal 5</span>
-        </div>
-        <div class="stat-row">
-          <span class="stat-key">api</span>
-          <span class="stat-val">OpenAI GPT</span>
-        </div>
-        <div class="stat-divider-inner"></div>
-        <div class="stat-row">
-          <span class="stat-key">status</span>
-          <span class="stat-val stat-val-accent">In Dev</span>
-        </div>
-        <div class="stat-row">
-          <span class="stat-key">source</span>
-          <span class="stat-val">GitHub</span>
-        </div>
-      </div>
-    </section>
-
-    <hr class="divider" />
-
-    <!-- ===================== SYSTEMS OVERVIEW ===================== -->
-    <section style="margin-bottom:2.5rem;">
-      <div class="section-head">
-        <span class="section-label">// systems.overview</span>
-        <div class="section-line"></div>
-      </div>
-
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--black); border:var(--border-heavy); margin-bottom:1px;">
-        <div class="service-block">
-          <div class="service-num">01</div>
-          <div class="service-title">Personality Data Assets</div>
-          <div class="service-desc">
-            Each NPC's personality is defined in a UE5 Data Asset — main description,
-            supporting details, named traits with intensity values, forbidden topics,
-            conditional edge cases, and default responses. Designers configure
-            full NPC behavior without touching a line of code.
-          </div>
-        </div>
-        <div class="service-block">
-          <div class="service-num">02</div>
-          <div class="service-title">GPT API Integration</div>
-          <div class="service-desc">
-            Async HTTP requests to the OpenAI API built on UE5's HTTP Plugin.
-            The data asset is packaged into a readable JSON payload, sent to GPT,
-            and the streamed response is parsed and output back into the game
-            at runtime.
+          <div class="art">
+            <img
+              src="../assets/art/llm-npc-plugin.webp"
+              width="1200"
+              height="900"
+              alt="A red television showing a speech bubble, on grass in a white room"
+            />
           </div>
         </div>
       </div>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--black); border:var(--border-heavy); border-top:none;">
-        <div class="service-block">
-          <div class="service-num">03</div>
-          <div class="service-title">Context Window Management</div>
-          <div class="service-desc">
-            Previous conversation context is passed alongside the current input
-            and data asset on every request — giving NPCs persistent memory
-            across a dialogue session while staying within API token limits.
-          </div>
+    </header>
+    <main class="wrap p-body">
+      <section class="p-intro">
+        <div>
+          <p>
+            A UE5 plugin integrating GPT-driven NPC dialogue with tunable personality profiles and behavioral
+            data assets. NPCs respond dynamically to player input via the OpenAI API — with per-character
+            personality, traits, edge cases, and context windows defined entirely in data assets, keeping all
+            configuration out of code and in the hands of designers.
+          </p>
         </div>
-        <div class="service-block">
-          <div class="service-num">04</div>
-          <div class="service-title">Blueprint-Accessible Interface</div>
-          <div class="service-desc">
-            The full plugin interface is exposed to Blueprint — designers can
-            trigger dialogue, pass player input, and handle NPC responses
-            without writing C++. Drop in, configure a data asset, and go.
-          </div>
+        <div class="tools">
+          <h3>Primary</h3>
+          <p class="tags">C++, Unreal Engine 5</p>
+          <h3>Systems &amp; tools</h3>
+          <p class="tags">OpenAI API, Plugin Arch, Data Assets, HTTP Plugin, Blueprint, NPC Design</p>
         </div>
+      </section>
+      <section>
+        <h2>How it works</h2>
+        <div class="panels">
+          <article class="panel">
+            <h3>Personality Data Assets</h3>
+            <p>
+              Each NPC's personality is defined in a UE5 Data Asset — main description, supporting details,
+              named traits with intensity values, forbidden topics, conditional edge cases, and default
+              responses. Designers configure full NPC behavior without touching a line of code.
+            </p>
+          </article>
+          <article class="panel">
+            <h3>GPT API Integration</h3>
+            <p>
+              Async HTTP requests to the OpenAI API built on UE5's HTTP Plugin. The data asset is packaged
+              into a readable JSON payload, sent to GPT, and the streamed response is parsed and output back
+              into the game at runtime.
+            </p>
+          </article>
+          <article class="panel">
+            <h3>Context Window Management</h3>
+            <p>
+              Previous conversation context is passed alongside the current input and data asset on every
+              request — giving NPCs persistent memory across a dialogue session while staying within API token
+              limits.
+            </p>
+          </article>
+          <article class="panel">
+            <h3>Blueprint-Accessible Interface</h3>
+            <p>
+              The full plugin interface is exposed to Blueprint — designers can trigger dialogue, pass player
+              input, and handle NPC responses without writing C++. Drop in, configure a data asset, and go.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section>
+        <h2>Screenshots</h2>
+        <div class="shots stack">
+          <img
+            class="shot"
+            src="../assets/images/llm-screen-3.jpg"
+            alt="LLM NPC Plugin — live in-game dialogue with GPT-generated response"
+            loading="lazy"
+          /><img
+            class="shot"
+            src="../assets/images/llm-screen-1.png"
+            alt="LLM NPC Plugin — personality data asset configuration"
+            loading="lazy"
+          /><img
+            class="shot"
+            src="../assets/images/llm-screen-2.png"
+            alt="LLM NPC Plugin — dialog config dev flow diagram"
+            loading="lazy"
+          />
+        </div>
+      </section>
+    </main>
+    <footer class="foot" id="contact">
+      <div class="wrap foot-row">
+        <nav class="lift" aria-label="Contact">
+          <a href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank" rel="noopener"
+            ><span class="push" aria-hidden="true">in</span>LinkedIn</a
+          ><a href="https://github.com/michaelrhall12345" target="_blank" rel="noopener"
+            ><span class="push" aria-hidden="true"
+              ><svg viewBox="0 0 16 16" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"
+                /></svg></span
+            >GitHub</a
+          ><a href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank" rel="noopener"
+            ><span class="push" aria-hidden="true">fi</span>Fiverr</a
+          ><a href="../assets/resume.pdf" target="_blank" rel="noopener"
+            ><span class="push" aria-hidden="true"
+              ><svg viewBox="0 0 16 16" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M3 1h7l3 3v11H3zM5.5 6.5h5v1.2h-5zm0 2.6h5v1.2h-5zm0 2.6h3.4v1.2H5.500z"
+                /></svg></span
+            >Resume</a
+          >
+        </nav>
+        <p>michael-hall.dev, 2026</p>
       </div>
-    </section>
-
-    <!-- ===================== SCREENSHOTS ===================== -->
-    <section style="margin-bottom:2.5rem;">
-      <div class="section-head">
-        <span class="section-label">// screenshots</span>
-        <div class="section-line"></div>
-      </div>
-
-      <!-- All three screenshots full width, stacked -->
-      <div style="border:var(--border-heavy); overflow:hidden; margin-bottom:1px;">
-        <img src="../assets/images/llm-screen-3.jpg"
-             alt="LLM NPC Plugin — live in-game dialogue with GPT-generated response"
-             style="width:100%; display:block;" />
-      </div>
-      <div style="border:var(--border-heavy); border-top:none; overflow:hidden; margin-bottom:1px;">
-        <img src="../assets/images/llm-screen-1.png"
-             alt="LLM NPC Plugin — personality data asset configuration"
-             style="width:100%; display:block;" />
-      </div>
-      <div style="border:var(--border-heavy); border-top:none; overflow:hidden;">
-        <img src="../assets/images/llm-screen-2.png"
-             alt="LLM NPC Plugin — dialog config dev flow diagram"
-             style="width:100%; display:block;" />
-      </div>
-    </section>
-
-    <!-- ===================== FOOTER ===================== -->
-    <footer class="footer">
-      <div class="footer-links">
-        <a class="footer-link" href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank">LinkedIn</a>
-        <a class="footer-link" href="https://github.com/michaelrhall12345" target="_blank">GitHub</a>
-        <a class="footer-link" href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank">Fiverr</a>
-        <a class="footer-link" href="../assets/resume.pdf" target="_blank">Resume</a>
-      </div>
-      <span class="footer-copy">michael-hall.dev // 2026</span>
+      <img class="floor" src="../assets/art/floor.webp" width="1600" height="190" alt="" loading="lazy" />
     </footer>
-
-  </div>
-
-</body>
+  </body>
 </html>

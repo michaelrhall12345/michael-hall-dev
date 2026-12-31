@@ -1,357 +1,353 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Michael R. Hall — Gameplay Engineer</title>
-  <meta property="og:title" content="Michael Hall — Gameplay Engineer" />
-  <meta property="og:description" content="UE5 gameplay & AI systems engineer. C++, multiplayer, Behavior Trees." />
-  <meta property="og:url" content="https://michael-hall.dev" />
-  <meta property="og:type" content="website" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-
-  <div class="page-wrapper">
-
-    <!-- ===================== NAV ===================== -->
-    <!-- #1: name larger, "gameplay engineer" inline beside name -->
-    <!-- #2: nav tabs replaced with social link buttons -->
-    <nav class="nav">
-      <div class="nav-logo-inline">
-        <span class="nav-logo-name-lg">Michael R. Hall</span>
-        <span class="nav-logo-divider">//</span>
-        <span class="nav-logo-id-inline">Gameplay Engineer</span>
-      </div>
-      <div class="footer-links">
-        <a class="footer-link" href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank">LinkedIn</a>
-        <a class="footer-link" href="https://github.com/michaelrhall12345" target="_blank">GitHub</a>
-        <a class="footer-link" href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank">Fiverr</a>
-        <a class="footer-link" href="assets/resume.pdf" target="_blank">Resume</a>
-      </div>
-    </nav>
-
-    <!-- ===================== HERO ===================== -->
-    <section class="hero-layout" style="display:grid; grid-template-columns:1fr 230px; gap:2rem; align-items:start; margin-bottom:2.5rem;">
-
-      <div>
-        <!-- #3: personal intro, not a slogan -->
-        <h1 style="font-family:var(--font-mono); font-size:44px; font-weight:400; color:var(--black); line-height:1.0; letter-spacing:-0.02em; margin-bottom:18px;">
-          Hey, I'm <span class="orange">Michael.</span>
-        </h1>
-        <p style="font-family:var(--font-mono); font-size:15px; color:var(--grey-text); line-height:1.9; max-width:460px; margin-bottom:1.5rem;">
-          Professional UE5 gameplay engineer with 3 years of hands-on experience
-          shipping AI and multiplayer systems for a live extraction shooter —
-          and now building combat, enemy AI, and GAS progression systems as a
-          contract and freelance engineer for Lost Boys Interactive and Studio Revive.
-          I specialize in C++ gameplay architecture, server-authoritative networking,
-          and scalable NPC behavior — with a natural instinct for what feels
-          <span class="orange">fun</span> and a relentless drive to make systems that are
-          both satisfying to play and built to scale.
-          I care deeply about the intersection of engineering and design, and bring
-          that perspective into every system I build.
-          Engineers, designers, and artists I've shipped with have consistently
-          described me as someone who raises the quality of the work around them —
-          and I'm currently looking for my next role.
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Michael R. Hall — Gameplay Engineer</title>
+    <meta
+      name="description"
+      content="UE5 gameplay &amp; AI systems engineer. C++, multiplayer, Behavior Trees."
+    />
+    <meta property="og:title" content="Michael R. Hall — Gameplay Engineer" />
+    <meta
+      property="og:description"
+      content="UE5 gameplay &amp; AI systems engineer. C++, multiplayer, Behavior Trees."
+    />
+    <meta property="og:url" content="https://michael-hall.dev" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://michael-hall.dev/assets/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap bar">
+      <a class="bar-name" href="#top">Michael R. Hall</a>
+      <nav class="links" aria-label="Main">
+        <a href="#work">Projects</a><a href="#about">About</a
+        ><a href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank" rel="noopener"
+          >LinkedIn</a
+        ><a href="https://github.com/michaelrhall12345" target="_blank" rel="noopener">GitHub</a
+        ><a href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank" rel="noopener"
+          >Fiverr</a
+        ><a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </div>
+    <header class="hero">
+      <img
+        class="room"
+        src="assets/art/room.webp"
+        width="1600"
+        height="900"
+        alt="An old beige computer monitor on a red stool, switched off, with its keyboard lying unplugged on the grass beside it. The room is a white office with a lawn for a floor."
+      />
+      <div class="wrap hero-text" id="top">
+        <h1>Hey, I'm Michael.</h1>
+        <p>
+          Professional UE5 gameplay engineer with 3 years of hands-on experience shipping AI and multiplayer
+          systems.
         </p>
-
-        <!-- #4: group labels orange, skill tags black with orange hover -->
-        <div class="tag-section">
-          <div class="tag-group">
-            <span class="tag-group-label-orange">// platforms &amp; languages</span>
-            <span class="tag tag-skill">C++</span>
-            <span class="tag tag-skill">Unreal Engine 5</span>
-            <span class="tag tag-skill">Blueprint</span>
-          </div>
-          <div class="tag-divider"></div>
-          <div class="tag-group">
-            <span class="tag-group-label-orange">// specializations</span>
-            <span class="tag tag-skill">Multiplayer</span>
-            <span class="tag tag-skill">AI Systems</span>
-            <span class="tag tag-skill">GAS</span>
-            <span class="tag tag-skill">Behavior Trees</span>
-            <span class="tag tag-skill">Server Auth</span>
-          </div>
-          <div class="tag-divider"></div>
-          <div class="tag-group">
-            <span class="tag-group-label-orange">// qualifications</span>
-            <span class="tag tag-skill">B.S. Computer Science</span>
-            <span class="tag tag-skill">Software Engineering</span>
-            <span class="tag tag-skill">Upsilon Pi Epsilon</span>
-            <span class="tag tag-skill">3.7+ GPA</span>
-            <span class="tag tag-skill">Bellevue University '26</span>
-          </div>
+        <div class="hero-actions">
+          <a class="btn" href="#work">See my projects</a
+          ><a class="btn btn-light" href="assets/resume.pdf" target="_blank" rel="noopener">Read my resume</a>
         </div>
       </div>
-
-      <div class="stat-block">
-        <div class="stat-title">// sys.profile</div>
-        <div class="stat-row">
-          <span class="stat-key">exp</span>
-          <span class="stat-val">3yr UE5</span>
+    </header>
+    <main>
+      <section class="work" id="work">
+        <div class="wrap">
+          <h2>Projects</h2>
+          <ul class="work-grid">
+            <li>
+              <a class="card" href="projects/no-mans-land.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/no-mans-land.webp"
+                    width="1200"
+                    height="900"
+                    alt="A big werewolf, claws raised, on grass in a white room"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>No Man's Land</h3>
+                <span class="card-kind">Contract</span>
+                <p>
+                  Lost Boys Interactive. Sole engineer on the investor-demo combat overhaul, now in post-demo
+                  production. Lock-on, motion warping, enemy AI.
+                </p>
+                <p class="uses">
+                  Soft Lock-On, Motion Warping, State Harness, Enemy AI, Behavior Trees, C++
+                </p></a
+              >
+            </li>
+            <li>
+              <a class="card" href="projects/alter-online.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/alter-online.webp"
+                    width="1200"
+                    height="900"
+                    alt="A small blue creature with cat ears and green wings beside a red fruit, on grass in a white room"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>Alter: Online</h3>
+                <span class="card-kind">Freelance</span>
+                <p>
+                  Studio Revive. UE5.7 + GAS. Multi-axis morph and stat progression for companion creatures,
+                  driven by what players feed them.
+                </p>
+                <p class="uses">GAS, Morph Targets, Data Assets, Interaction, UE 5.7, C++</p></a
+              >
+            </li>
+            <li>
+              <a class="card" href="projects/reaper-actual.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/reaper-actual.webp"
+                    width="1200"
+                    height="900"
+                    alt="Two soldiers standing on grass in a white room, talking to each other"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>Reaper Actual</h3>
+                <span class="card-kind">Professional</span>
+                <p>
+                  Live extraction shooter. AI ticketing subsystem, auto turret, Smart Object patrol framework,
+                  Blueprint-to-C++ migrations.
+                </p>
+                <p class="uses">Behavior Trees, EQS, Smart Objects, Wwise, Replication, C++, GAS</p></a
+              >
+            </li>
+            <li>
+              <a class="card" href="projects/tooth-and-nail.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/tooth-and-nail.webp"
+                    width="1200"
+                    height="900"
+                    alt="Two retro robots squaring up in boxing gloves, on grass in a white room"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>Tooth &amp; Nail</h3>
+                <span class="card-kind">In Dev</span>
+                <p>
+                  Multiplayer martial arts fighter. Directional guard, posture system, server-auth combat
+                  pipeline. Active devlog.
+                </p>
+                <p class="uses">
+                  Combat Pipeline, Server Auth, Guard States, Animation BPs, Posture System
+                </p></a
+              >
+            </li>
+            <li>
+              <a class="card" href="projects/llm-npc-plugin.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/llm-npc-plugin.webp"
+                    width="1200"
+                    height="900"
+                    alt="A red television showing a speech bubble, on grass in a white room"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>LLM NPC Plugin</h3>
+                <span class="card-kind">Plugin</span>
+                <p>
+                  UE5 plugin integrating GPT-driven NPC dialogue with tunable personality and behavioral data
+                  assets. OpenAI API integration.
+                </p>
+                <p class="uses">OpenAI API, C++, Plugin Arch, Data Assets, NPC Design</p></a
+              >
+            </li>
+            <li>
+              <a class="card" href="projects/playable-demos.html"
+                ><div class="art">
+                  <img
+                    src="assets/art/playable-demos.webp"
+                    width="1200"
+                    height="900"
+                    alt="An arcade cabinet on grass in a white room"
+                    loading="lazy"
+                  />
+                </div>
+                <h3>Playable Demos</h3>
+                <span class="card-kind">Playable</span>
+                <p>
+                  Stay A While is playable now on itch.io. No Man's Land is coming soon to Steam. Plus
+                  CyberSekiro, an earlier combat prototype.
+                </p>
+                <p class="uses">Parry Systems, Lock-on, Blendspaces, Hit Detection, Team Lead</p></a
+              >
+            </li>
+          </ul>
         </div>
-        <div class="stat-row">
-          <span class="stat-key">role</span>
-          <span class="stat-val">Gameplay Eng.</span>
-        </div>
-        <div class="stat-row">
-          <span class="stat-key">engine</span>
-          <span class="stat-val">Unreal 5</span>
-        </div>
-        <div class="stat-divider-inner"></div>
-        <div class="stat-row">
-          <span class="stat-key">location</span>
-          <span class="stat-val">Chicago, IL</span>
-        </div>
-        <div class="avail-badge">
-          <span class="avail-dot"></span>
-          <span class="avail-text">Available</span>
-        </div>
-      </div>
-
-    </section>
-
-    <hr class="divider" />
-
-    <!-- ===================== PROJECT LOG ===================== -->
-    <!-- #7: SYS-003 is now LLM NPC Plugin, multiplayer plugin folded into T&N -->
-    <section id="work">
-
-      <div class="section-head">
-        <span class="section-label">// project.log</span>
-        <div class="section-line"></div>
-      </div>
-
-      <div class="projects-layout">
-
-        <div class="project-grid">
-
-          <a class="card" data-project="NML"
-             href="projects/no-mans-land.html">
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-001</span>
-                <span class="card-badge">Contract</span>
-              </div>
-              <div class="card-title">No Man's Land</div>
-              <div class="card-desc">Lost Boys Interactive. Sole engineer on the investor-demo combat overhaul, now in post-demo production. Lock-on, motion warping, enemy AI.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">UE5</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Combat</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">AI</span>
+      </section>
+      <section class="about" id="about">
+        <div class="wrap">
+          <div class="about-grid">
+            <img
+              class="about-art"
+              src="assets/art/about.webp"
+              width="600"
+              height="736"
+              loading="lazy"
+              alt="Michael smiling in front of the Chicago skyline, in a red picture frame"
+            />
+            <div class="about-text">
+              <h2>About</h2>
+              <p>
+                My hands-on experience comes from shipping AI and multiplayer systems for a live extraction
+                shooter. Now I'm building combat, enemy AI, and GAS progression systems as a contract and
+                freelance engineer for Lost Boys Interactive and Studio Revive.
+              </p>
+              <p>
+                I specialize in C++ gameplay architecture, server-authoritative networking, and scalable NPC
+                behavior, with a natural instinct for what feels fun and a relentless drive to make systems
+                that are both satisfying to play and built to scale.
+              </p>
+              <p>
+                I care deeply about the intersection of engineering and design, and bring that perspective
+                into every system I build. Engineers, designers, and artists I've shipped with have
+                consistently described me as someone who raises the quality of the work around them.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>Experience</dt>
+                  <dd>3 years in UE5</dd>
                 </div>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-          <a class="card" data-project="ALT"
-             href="projects/alter-online.html">
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-002</span>
-                <span class="card-badge">Freelance</span>
-              </div>
-              <div class="card-title">Alter: Online</div>
-              <div class="card-desc">Studio Revive. UE5.7 + GAS. Multi-axis morph and stat progression for companion creatures, driven by what players feed them.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">UE5</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">GAS</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Progression</span>
+                <div>
+                  <dt>Location</dt>
+                  <dd>Chicago, IL</dd>
                 </div>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-          <a class="card" data-project="RA"
-             href="projects/reaper-actual.html">
-            <div class="card-bg" style="background-image:url('assets/images/ra-thumb.jpg');"></div>
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-003</span>
-                <span class="card-badge">Professional</span>
-              </div>
-              <div class="card-title">Reaper Actual</div>
-              <div class="card-desc">Live extraction shooter. AI ticketing subsystem, auto turret, Smart Object patrol framework, Blueprint-to-C++ migrations.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">UE5</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">C++</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Multiplayer</span>
+                <div>
+                  <dt>Status</dt>
+                  <dd>Available</dd>
                 </div>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-          <a class="card" data-project="TN"
-             href="projects/tooth-and-nail.html">
-            <div class="card-bg" style="background-image:url('assets/images/tn-thumb.jpg');"></div>
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-004</span>
-                <span class="card-badge">In Dev</span>
-              </div>
-              <div class="card-title">Tooth &amp; Nail</div>
-              <div class="card-desc">Multiplayer martial arts fighter. Directional guard, posture system, server-auth combat pipeline. Active devlog.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">UE5</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Combat</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Devlog</span>
-                </div>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-          <a class="card" data-project="LLM"
-             href="projects/llm-npc-plugin.html">
-            <div class="card-bg" style="background-image:url('assets/images/llm-thumb.jpg');"></div>
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-005</span>
-                <span class="card-badge">Plugin</span>
-              </div>
-              <div class="card-title">LLM NPC Plugin</div>
-              <div class="card-desc">UE5 plugin integrating GPT-driven NPC dialogue with tunable personality and behavioral data assets. OpenAI API integration.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">Plugin</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">OpenAI</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">C++</span>
-                </div>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-          <a class="card" data-project="DEMOS"
-             href="projects/playable-demos.html">
-            <div class="card-bg" style="background-image:url('assets/images/demos-thumb.jpg');"></div>
-            <div class="card-overlay"></div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="card-code">SYS-006</span>
-                <span class="card-badge">Playable</span>
-              </div>
-              <div class="card-title">Playable Demos</div>
-              <div class="card-desc">Stay A While &amp; CyberSekiro. Shipped builds on itch.io. C++ combat, parry systems, capstone team lead.</div>
-              <div class="card-footer">
-                <div class="card-tags-sm">
-                  <span class="card-tag-sm">itch.io</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">C++</span>
-                  <span class="card-tag-sm">·</span>
-                  <span class="card-tag-sm">Combat</span>
-                </div>
-                <span class="card-arrow">→</span>
-              </div>
-            </div>
-          </a>
-
-        </div>
-
-        <!-- preview panel -->
-        <div class="preview-panel">
-          <div class="preview-panel-label">// project.detail</div>
-          <div class="preview-body">
-            <div class="preview-hint" id="preview-hint">hover a project<br>for more information</div>
-            <div class="preview-content" id="preview-content">
-              <div class="preview-project-name" id="preview-name"></div>
-              <div class="preview-divider"></div>
-              <div class="preview-desc" id="preview-desc"></div>
-              <div>
-                <div class="preview-skill-label">// systems used</div>
-                <div class="preview-tags" id="preview-tags">
-                  <span class="preview-tag">C++</span>
-                  <span class="preview-tag">Unreal Engine 5</span>
-                  <span class="preview-tag">GAS</span>
-                  <span class="preview-tag">Blueprint</span>
-                  <span class="preview-tag">Behavior Trees</span>
-                  <span class="preview-tag">EQS</span>
-                  <span class="preview-tag">Smart Objects</span>
-                  <span class="preview-tag">Replication</span>
-                  <span class="preview-tag">Motion Warping</span>
-                  <span class="preview-tag">Git</span>
-                  <span class="preview-tag">Perforce</span>
-                  <span class="preview-tag">Wwise</span>
-                </div>
-              </div>
-              <div class="preview-cta" id="preview-cta"></div>
+              </dl>
             </div>
           </div>
+          <div class="skills">
+            <div>
+              <h3>Platforms and languages</h3>
+              <ul>
+                <li>C++</li>
+                <li>Unreal Engine 5</li>
+                <li>Blueprint</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Specializations</h3>
+              <ul>
+                <li>Multiplayer</li>
+                <li>AI Systems</li>
+                <li>GAS</li>
+                <li>Behavior Trees</li>
+                <li>Server Auth</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Qualifications</h3>
+              <ul>
+                <li>B.S. Computer Science</li>
+                <li>Software Engineering</li>
+                <li>Upsilon Pi Epsilon</li>
+                <li>3.7+ GPA</li>
+                <li>Bellevue University '26</li>
+              </ul>
+            </div>
+            <img
+              class="cooler"
+              src="assets/art/cooler.webp"
+              width="240"
+              height="490"
+              loading="lazy"
+              alt="An office water cooler standing on the lawn, with a goldfish swimming in the bottle"
+            />
+          </div>
         </div>
-
-      </div>
-
-    </section>
-
-    <hr class="divider" />
-
-    <!-- ===================== AVAILABLE FOR ===================== -->
-    <!-- #6: reframed — full-time primary, freelance and consult secondary -->
-    <section id="available" style="margin-bottom:2.5rem;">
-
-      <div class="section-head">
-        <span class="section-label" style="color:var(--orange);">
-          <span class="avail-dot" style="margin-right:6px;"></span>// available.for
-        </span>
-        <div class="section-line"></div>
-      </div>
-
-      <div class="services-grid" style="grid-template-columns:1fr 1fr 1fr;">
-        <div class="service-block">
-          <div class="service-num">01 — Primary</div>
-          <div class="service-title">Full-Time Roles</div>
-          <div class="service-desc">Seeking a salaried gameplay engineering position at a studio working on something worth caring about.</div>
+      </section>
+      <section class="hire" id="available">
+        <div class="wrap hire-grid">
+          <div>
+            <h2>I'm looking for my next full-time role</h2>
+            <p>
+              Seeking a salaried gameplay engineering position at a studio working on something worth caring
+              about.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="btn"
+                href="https://www.linkedin.com/in/michael-hall-400491303/"
+                target="_blank"
+                rel="noopener"
+                >Message me on LinkedIn</a
+              ><a class="btn btn-light" href="assets/resume.pdf" target="_blank" rel="noopener"
+                >Read my resume</a
+              >
+            </div>
+          </div>
+          <div class="hire-also">
+            <div>
+              <h3>Freelance Dev</h3>
+              <p>
+                Custom UE5 gameplay features, AI systems, and multiplayer architecture. Available via
+                <a
+                  href="https://www.fiverr.com/michaelhall123?public_mode=true"
+                  target="_blank"
+                  rel="noopener"
+                  >Fiverr</a
+                >.
+              </p>
+            </div>
+            <div>
+              <h3>Consultation</h3>
+              <p>
+                C++ refactors, GAS integration, server-authoritative networking review, and systems
+                architecture.
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="service-block">
-          <div class="service-num">02 — Available</div>
-          <div class="service-title">Freelance Dev</div>
-          <div class="service-desc">Custom UE5 gameplay features, AI systems, and multiplayer architecture. Available via Fiverr.</div>
-        </div>
-        <div class="service-block">
-          <div class="service-num">03 — Available</div>
-          <div class="service-title">Consultation</div>
-          <div class="service-desc">C++ refactors, GAS integration, server-authoritative networking review, and systems architecture.</div>
-        </div>
+      </section>
+    </main>
+    <footer class="foot" id="contact">
+      <div class="wrap foot-row">
+        <nav class="lift" aria-label="Contact">
+          <a href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank" rel="noopener"
+            ><span class="push" aria-hidden="true">in</span>LinkedIn</a
+          ><a href="https://github.com/michaelrhall12345" target="_blank" rel="noopener"
+            ><span class="push" aria-hidden="true"
+              ><svg viewBox="0 0 16 16" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"
+                /></svg></span
+            >GitHub</a
+          ><a href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank" rel="noopener"
+            ><span class="push" aria-hidden="true">fi</span>Fiverr</a
+          ><a href="assets/resume.pdf" target="_blank" rel="noopener"
+            ><span class="push" aria-hidden="true"
+              ><svg viewBox="0 0 16 16" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M3 1h7l3 3v11H3zM5.5 6.5h5v1.2h-5zm0 2.6h5v1.2h-5zm0 2.6h3.4v1.2H5.500z"
+                /></svg></span
+            >Resume</a
+          >
+        </nav>
+        <p>michael-hall.dev, 2026</p>
       </div>
-
-    </section>
-
-    <!-- ===================== FOOTER ===================== -->
-    <footer class="footer" id="contact">
-      <div class="footer-links">
-        <a class="footer-link" href="https://www.linkedin.com/in/michael-hall-400491303/" target="_blank">LinkedIn</a>
-        <a class="footer-link" href="https://github.com/michaelrhall12345" target="_blank">GitHub</a>
-        <a class="footer-link" href="https://www.fiverr.com/michaelhall123?public_mode=true" target="_blank">Fiverr</a>
-        <a class="footer-link" href="assets/resume.pdf" target="_blank">Resume</a>
-      </div>
-      <span class="footer-copy">michael-hall.dev // 2026</span>
+      <img
+        class="floor"
+        src="assets/art/floor-goat.webp"
+        width="1600"
+        height="250"
+        alt="A goat standing on the lawn"
+        loading="lazy"
+      />
     </footer>
-
-  </div>
-
-  <script src="script.js"></script>
-
-</body>
+  </body>
 </html>
